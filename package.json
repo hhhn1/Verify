@@ -1,0 +1,6 @@
+{
+"name": "verify-bot",
+"scripts": {
+"start": "node index.js"
+}
+}
